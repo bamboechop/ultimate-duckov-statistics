@@ -1,7 +1,13 @@
-# Unreleased
+# Ultimate Duckov Statistics 1.6.1
 
-- First Person Camera headshots now observe its explicit target-specific head-hit result instead of requiring an exact DLL fingerprint. Unrelated mod updates no longer disable tracking. Explosions and generic critical hits remain excluded from headshots.
-- A startup popup lists disabled recording capabilities before a run, with an acknowledgement button and a pointer to UDS Diagnostics. Initialization failure also raises a warning; historical gaps alone do not.
+Version 1.6.1 fixes three issues that affect raid results and adds an early warning for disabled recording.
+
+- **Multi-map extractions.** Raid time, kills and estimated net value now carry through map travel. Loading the destination map could previously clear the results screen even when the Runs tab recorded the whole raid.
+- **First Person Camera headshots.** UDS reads the mod's head-hit result for the individual target. Compatible FPC updates can keep recording headshots without an exact DLL match. Explosions and ordinary critical hits are excluded.
+- **Damage details.** Damage sources that use no ammunition no longer display an unknown-ammunition placeholder.
+- **Startup warning.** When recording fails to initialize or a recording capability is disabled, UDS shows a warning and points you to Diagnostics. Gaps in older runs do not trigger it.
+
+Requires Duckov 2.3.30 on Windows and separately installed HarmonyLib. Install the versioned ZIP using the [installation guide](INSTALL.md). Existing schema-1 statistics and settings carry forward.
 
 # Ultimate Duckov Statistics 1.6.0
 
@@ -16,7 +22,7 @@ Version 1.6.0 focuses on recording modded personal playthroughs and clearer comb
 
 Requires Duckov 2.3.30 on Windows and separately installed HarmonyLib. Profile/export schema 1 and the `v1` data directory are unchanged. Existing current-format statistics and settings are preserved. This release does not automatically reconstruct missing history, requalify older excluded records, or apply the separately requested slot-specific repairs performed during development.
 
-The candidate package is `UltimateDuckovStatistics-v1.6.0.zip` plus its `.sha256` sidecar. It contains the same 13 installable files and excludes diagnostic instrumentation and game/Harmony binaries. See [installation](INSTALL.md), [recording policy](docs/RECORD_BY_DEFAULT.md), and [validation evidence](TESTING.md). Native combat, extraction, container access, item-cost crafting and bandage healing have been exercised. Paid crafting could not be exercised because no paid recipe is available in the current playthrough; throwables remain unverified. GitHub release publication and Workshop upload/subscription verification remain separate steps.
+The published package is `UltimateDuckovStatistics-v1.6.0.zip` plus its `.sha256` sidecar. It contains the same 13 installable files and excludes diagnostic instrumentation and game/Harmony binaries. See [installation](INSTALL.md), [recording policy](docs/RECORD_BY_DEFAULT.md), and [validation evidence](TESTING.md). Native combat, extraction, container access, item-cost crafting and bandage healing have been exercised. Paid crafting could not be exercised because no paid recipe is available in the current playthrough; throwables remain unverified. GitHub release publication and Workshop upload/subscription verification remain separate steps.
 
 # Ultimate Duckov Statistics 1.5.0
 

@@ -2,7 +2,7 @@
 
 Ultimate Duckov Statistics (UDS) records proven single-player gameplay events in local per-save profiles. It never writes Duckov save files and has no telemetry or online account.
 
-**Version 1.6.0** focuses on recording modded personal playthroughs by default, modded personal records, First Person Camera compatibility, explosive-barrel attribution and measured crafting costs. Existing captured values remain visible when older history is incomplete. See [release notes](RELEASE_NOTES.md), the [recording policy](docs/RECORD_BY_DEFAULT.md), and [GitHub releases](https://github.com/bamboechop/ultimate-duckov-statistics/releases) for published downloads. Workshop publication and subscription-install verification remain separate steps in the [release procedure](docs/RELEASE_PROCESS.md).
+**Version 1.6.1** preserves the extraction summary across map travel, improves First Person Camera headshot tracking, and warns when recording capabilities are disabled at startup. See the [release notes](RELEASE_NOTES.md) and [GitHub downloads](https://github.com/bamboechop/ultimate-duckov-statistics/releases).
 
 ## Install and use
 

@@ -8,11 +8,15 @@
 
 RC1 was published from `58591d5a397abd484284291fd95ab92d949f46fb`. RC2 was published from `f6cd8840b2cdbaface9ad3aeaf99efc9770b9021`; its [independent publication readback](RC2_PUBLICATION.json) passed. The package inventory remains 13 files, including the tracked Workshop preview and pinned storage dependencies. Encounter history received focused ordinary-build gameplay acceptance on September 16, 2026; see the [production acceptance record](COMBAT_ENCOUNTER_PRODUCTION.md#september-16-2026-reviewed-build-acceptance). Earlier tags, release assets and batch packages retain their historical identities.
 
-## Version 1.6.0 preparation
+## Version 1.6.1
+
+The [v1.6.1 release](https://github.com/bamboechop/ultimate-duckov-statistics/releases/tag/v1.6.1) covers multi-map extraction results, FPC headshots, startup recording warnings and encounter ammunition labels. The release page provides the package and checksum.
+
+## Version 1.6.0
 
 The 1.6.0 scope includes record-by-default mod observation, modded personal records, installed FPC compatibility, explosive-barrel attribution/icon corrections, measured crafting payment costs and clearer current-versus-historical coverage presentation. See [release notes](../RELEASE_NOTES.md) and [recording evidence](RECORD_BY_DEFAULT.md). Profile/export schema 1 and the package inventory remain unchanged. Native combat, extraction, containers, item-cost crafting and bandage healing were exercised on the behavior candidate. Paid crafting is not exercised because no paid recipe is accessible in the current playthrough; throwables remain pending user-controlled checks. A version-only rebuild does not claim those missing cases passed.
 
-Preparation produces a branch, draft PR and immutable source/package evidence. It does not create a release tag or upload a GitHub or Workshop release. After merge, reproduce the exact merged source and complete the publication steps below. Do not infer publication or completion of native acceptance from a successful package build.
+[Version 1.6.0 is available on GitHub](https://github.com/bamboechop/ultimate-duckov-statistics/releases/tag/v1.6.0).
 
 ## Prepare a future GitHub release build
 
@@ -41,7 +45,7 @@ After the user publishes a new release, verify the tag target, final-release fla
 
 ## First Steam Workshop listing
 
-The prepared next Workshop version is 1.6.0; `publishedFileId = 0` remains correct until the first Workshop item is created. Do not fabricate an ID or create another listing for subsequent updates. Record the assigned ID, item URL, visibility and verified payload after creation, then use that same item for updates.
+The prepared next Workshop version is 1.6.1; `publishedFileId = 0` remains correct until the first Workshop item is created. Do not fabricate an ID or create another listing for subsequent updates. Record the assigned ID, item URL, visibility and verified payload after creation, then use that same item for updates.
 
 The source of truth for the thumbnail is [mod/preview.png](../mod/preview.png); title, short description, category tags and Workshop ID live in [mod/info.ini](../mod/info.ini). Replace/update those tracked files, validate, commit and push them before uploading. There is no separate `info.txt` and no manual copy into the installed mod folder. The chosen preview is a square PNG below 1 MiB. The prepared [description and translation invitation](WORKSHOP_DESCRIPTION.md) includes the preview's AI-art disclosure; use the full description on the Workshop page after creation.
 

@@ -1,6 +1,10 @@
 # Validation and delivery evidence
 
-## FPC headshot result observer and startup warning (unreleased)
+## 1.6.1 extraction and encounter regressions
+
+The extraction UI regression closes the destination view before its first open and verifies all three results after extraction. The encounter presentation tests cover ammunition labels on damage sources that use no ammunition. An in-game rerun of the multi-map extraction after the fix is pending.
+
+## 1.6.1 FPC headshot result observer and startup warning
 
 The real Harmony observation probe source-links the production FPC resolver, result observer and capture policy. It exercises a new dynamic `FirstPersonCamera` module that has no approved binary identity, reads the prefix's actual out-state through injection, rejects generic critical body hits and explosion headshots, consumes evidence once, clears completed scopes and disables headshot evidence when the active FPC prefix disappears. The first generic-argument-array implementation failed this probe because its out-state was stale; direct boxed output parameters pass.
 
