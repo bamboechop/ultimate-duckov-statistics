@@ -67,6 +67,24 @@ public sealed class ExtractionSummaryUiTests : IDisposable
     }
 
     [Fact]
+    public void DestinationViewClosingDuringInitializationPreservesRaidResults()
+    {
+        decimal carriedValue = 100;
+        using var ui = new NativeExtractionSummary(() => "g", _ => { }, () => carriedValue);
+        ui.Begin("g", "r", true);
+        view.Close(); // Duckov's View.Awake closes the new destination view before its first open.
+        carriedValue = 175;
+        ui.Terminal(RunOutcome.Extracted);
+        ui.Complete(Run());
+        view.Open();
+
+        var labels = content.GetComponentsInChildren<TextMeshProUGUI>(true).Select(label => label.text);
+        Assert.Contains("00:01:02", labels);
+        Assert.Contains("3", labels);
+        Assert.Contains("+75", labels);
+    }
+
+    [Fact]
     public void LateTerminalCompletionRefreshesOpenViewWithoutRebuildingNativeContent()
     {
         using var ui = new NativeExtractionSummary(() => "g", _ => { }, () => 100);

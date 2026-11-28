@@ -165,7 +165,8 @@ internal sealed class NativeExtractionSummary : IDisposable
 
     private void OnClose(ManagedUIElement element)
     {
-        if (element is ClosureView) Reset();
+        // View.Awake also closes newly created views during travel.
+        if (ReferenceEquals(element, owner)) Reset();
     }
 
     private void DestroyBlock()
