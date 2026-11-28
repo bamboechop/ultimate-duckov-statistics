@@ -1,4 +1,4 @@
-# Workshop description for 1.6.0
+# Workshop description for 1.6.1
 
 Paste the contents of the code block below into the Steam Workshop description. It uses [Steam formatting tags](https://steamcommunity.com/comment/ForumTopic/formattinghelp); do not copy the Markdown code fences or these preparation notes. The final link is the GitHub repository, following the author attribution and AI usage disclosure.
 

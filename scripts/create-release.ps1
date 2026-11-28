@@ -3,7 +3,7 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$DuckovPath,
 
-    [string]$Version = '1.6.0'
+    [string]$Version = '1.6.1'
 )
 
 $ErrorActionPreference = 'Stop'
